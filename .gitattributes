@@ -1,0 +1,3 @@
+# Keep bytes exactly as packaged: MANIFEST.json records SHA-256 of each file,
+# so git must not convert CRLF/BOM line endings.
+* -text

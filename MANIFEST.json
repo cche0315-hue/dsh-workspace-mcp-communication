@@ -1,0 +1,54 @@
+﻿{
+    "name":  "dsh-workspace-mcp-communication",
+    "version":  "1.0.0",
+    "createdAt":  "2026-10-29T22:41:58.1533014+08:00",
+    "sourceClientSha256":  "a5e88357f112b124390b8912c5b146d28dcf84463c5f3b81ef571a0610395ea9",
+    "sourceGuideSha256":  "e65ebbbf7e8ddb06dd4fed09308769c49f2651435bf550869caf82c07d5db744",
+    "clientChanges":  [
+                          "Require explicit key file instead of machine-specific default",
+                          "Explicit opt-in native queue for running recipients",
+                          "Disable environment HTTP proxies; preserve no-redirect guard"
+                      ],
+    "archivePrefixAdded":  true,
+    "validation":  {
+                       "offlineTestsPassed":  13,
+                       "offlineTestsFailed":  0,
+                       "realCredentialReads":  0,
+                       "httpRequests":  0,
+                       "realSessionMutations":  0,
+                       "registeredWithDsh":  false
+                   },
+    "files":  [
+                  {
+                      "path":  "SKILL.md",
+                      "bytes":  7329,
+                      "sha256":  "17b4300a76716fa9998f0aed3194e412abc23dc14bcdafd0fc0e640738f98502"
+                  },
+                  {
+                      "path":  "scripts/dsh_session_message_once.py",
+                      "bytes":  8570,
+                      "sha256":  "941caa3959b656829fcada57dafc4994176264864439b2be52fad6526ed2bf4b"
+                  },
+                  {
+                      "path":  "references/protocol.md",
+                      "bytes":  4250,
+                      "sha256":  "ed998f46f20b1dc0e8d8112599770bb52a0b10ac6318d4421e035a1ad4714553"
+                  },
+                  {
+                      "path":  "references/verified-guide-20261029.md",
+                      "bytes":  14873,
+                      "sha256":  "1e5dccc18082e95367cc3b25da53113a5341afc9c4d771073f9632b1c4ad0b3e"
+                  },
+                  {
+                      "path":  "tests/test_client_offline.py",
+                      "bytes":  6425,
+                      "sha256":  "32a5eef64e582d0ce8cfe773df61baa81309d1b40fa359d90c53f755621026f2"
+                  },
+                  {
+                      "path":  "tests/package_from_sources.py",
+                      "bytes":  3700,
+                      "sha256":  "1a46b6653866ceaa88ccfd99945426896bc98ea239a8cdf8cc24577010c0788c"
+                  }
+              ],
+    "manifestSelfHashExcluded":  true
+}
